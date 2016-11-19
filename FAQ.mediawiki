@@ -1,0 +1,7 @@
+===Why "Q"Term?===
+In the beginning, "Q" is selected after we counted from A to Z because it is easy to pronounce and not in use (which is not true [http://www.magnicomp.com/qterm/ as we found later on]). 
+
+Now we offer several "new" interpretions, and choose whichever you like,
+*'''Q'''uick '''T'''erminal, as officially used
+*'''Q'''utie  '''T'''erminal, as we want it to be
+*'''Q'''t  '''T'''erminal, according to the well known KDE/Qt vs GNOME/GTK naming convention
