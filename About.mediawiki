@@ -1,0 +1,32 @@
+QTerm is a BBS client in Linux. Our original goal is to make it a practical tool. The latest stable version is 0.4.0. The new development is carrying on in SVN, without any release plan yet.
+
+===Authors===
+*kingson ( xiaokiangwang at yahoo.com.cn )
+*fiasco ( yinshouyi at peoplemail.com.cn )
+*hooey ( hephooey at fastmail.fm )
+
+===Features===
+*support mouse in Firebird BBS
+*copy and paste
+*article download
+*address book
+*proxy support
+*anti-ilde
+*auto-reply
+*display and input cross language GB and BIG5
+*QtScript support
+===Requirements===
+QTerm is based on [http://www.qtsoftware.com/ Trolltech]'s [http://www.qtsoftware.com/downloads Qt] 4.x, so be sure you have the correct library.
+===Bug Report===
+QTerm is a new project, so you may find many problems. If you can't find the solution after look up the [[FAQ]], please contact us
+===License===
+QTerm is released under [http://www.gnu.org GNU General Public License (GPL)].
+===Acknowledgment===
+We want to thank:
+*smartfish (smartfish at 263.net)
+*kafa (kafa at 263.net)
+*starw (starw at gnuchina.org)
+*Merlion (vonjian at yahoo.com)
+*hwang (hwangxw at fm365.com)
+*Nimrod (Nimrod.bbs at smth.org)
+*cppgx (cppgx.bbs at smth.org)
