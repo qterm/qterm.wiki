@@ -1,5 +1,5 @@
 ===Welcome to the QTerm Home Page===
-QTerm is a BBS client in Linux, written in Qt, Here you can find all kinds of information about QTerm. And if you are a new user, we suggest you start from our [[documentation]] page. You may also want to visit our [http://sourceforge.net/projects/qterm project] page on SourceForge.
+QTerm is a BBS client in Linux, written in Qt, Here you can find all kinds of information about QTerm. And if you are a new user, we suggest you start from our [[Getting Started|getting started]] page. You may also want to visit our [http://sourceforge.net/projects/qterm project] page on SourceForge.
 <!-- {{News}} -->
 
 ===News===
