@@ -16,7 +16,7 @@ QTerm is a BBS client in Linux. Our original goal is to make it a practical tool
 *display and input cross language GB and BIG5
 *QtScript support
 ===Requirements===
-QTerm is based on [http://www.qtsoftware.com/ Trolltech]'s [http://www.qtsoftware.com/downloads Qt] 4.x, so be sure you have the correct library.
+QTerm is based on [https://www.qt.io/ Qt], so be sure you have the correct library.
 ===Bug Report===
 QTerm is a new project, so you may find many problems. If you can't find the solution after look up the [[FAQ]], please contact us
 ===License===
