@@ -9,11 +9,11 @@ This document is for getting you started in a few minutes. It may not answer all
 *If you want to compile QTerm, you need the development package of X, Qt, OpenSSL (optional).
 
 ===Getting QTerm===
-Download the latest source from our [[download]] page. Currently the stable version is 0.4, but the code is very old and outdated. On the other side the unstable version is almost stable enough for everyday use, so we recommend using the unstable version.
+Download the latest source from our [https://github.com/qterm/qterm/releases download] page. Currently the stable version is 0.4, but the code is very old and outdated. On the other side the unstable version is almost stable enough for everyday use, so we recommend using the unstable version.
 
 Usually we will provide binary packages: rpm ,deb etc, you can easily install them just like other packages. But because of the lacking of man power, you might need to download the source package and compile it by yourself. Don't be afraid, we will show you how to compile QTerm in the following part.
 
-If you enjoy hunting bugs and committing patches, the SVN source is your best choice. You can find instructions in the [[download]] page too.
+If you enjoy hunting bugs and committing patches, the SVN source is your best choice. You can find instructions in the [https://github.com/qterm/qterm/releases download] page too.
 
 ===Configuring QTerm===
 Suppose you need to compile QTerm by yourself, the first thing you need to do is unpacking the source package and configuring QTerm:
