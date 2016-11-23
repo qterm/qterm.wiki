@@ -1,4 +1,5 @@
 [![Build Status](https://travis-ci.org/qterm/qterm.svg?branch=master)](https://travis-ci.org/qterm/qterm)
+[![Build Status](https://ci.appveyor.com/api/projects/status/github/qterm/qterm?branch=master&svg=true)](https://ci.appveyor.com/project/hephooey/qterm)
 * [**Home**](https://github.com/qterm/qterm/wiki/Home)
 * [**Getting Started**](https://github.com/qterm/qterm/wiki/Getting-started)
 * [**Enhancing QTerm with scripts**](https://github.com/qterm/qterm/wiki/Enhancing-QTerm-with-scripts)
