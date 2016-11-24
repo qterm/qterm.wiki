@@ -3,6 +3,10 @@ QTerm is a BBS client in Linux, written in Qt, Here you can find all kinds of in
 <!-- {{News}} -->
 
 ===News===
+====QTerm 0.7.0 released!====
+
+Finally a new version of QTerm is released. This is the long overdue, and a lot of things have happened since 0.5.12. In addition to Qt4, This is the first QTerm release to support the latest Qt 5. We also extended our ssh code to support more the encryption and authentication methods, noticibly it is now possible to ssh to newsmth with RSA public key. The UI elements have been tuned to look more pleasing in HiDPI monitors. Finally as usual a lot of bugs were fixed in 0.7.0. We hope everyone will enjoy the new release.
+
 ====QTerm 0.5.12 released!====
 
 We finally have some time to put out a new release for the new year, 0.5.12 has some new and interesting features. The most important change is the two new panel to your ANSI editing easier. The new xml addressbook format is finally landed, the old addressbook formate should be able to upgrade seamlessly, but it is in case something went wrong, you can always find your addressbook file in the $HOME/.qterm directory. We also continue to improved the rendering result, thanks to the patches from gonwan. For the eyecandy lovers, you can enjoy the tranlucent background in QTerm now, the background will be blurred if you have KDE and the blur effect is enable. There are also some bugfixes as usual, enjoy 0.5.12.
@@ -20,6 +24,7 @@ The first release of QTerm in the new year has arrived. The QtScript support in 
 A new release in the holiday season, there are some new features like the shining close dialog, but the code is start to settle down, and I have been focusing on stability and bug fix in this release, give it some extensive tests and report bugs and feature request to our [https://sourceforge.net/tracker/?group_id=79581&atid=557094 tracker].
 
 ====Archives====
+*11/24/16---QTerm 0.7.0 released.
 *03/05/11---QTerm 0.5.12 released.
 *06/12/10---QTerm 0.5.11 released.
 *01/16/10---QTerm 0.5.10 released.
