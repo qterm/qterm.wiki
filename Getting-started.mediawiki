@@ -27,6 +27,7 @@ By default, QTerm will be installed to /usr/local, if you want to install it to 
  cmake .. -DCMAKE_INSTALL_PREFIX=/the/new/path
 
 There are a few other useful variables to control the configuration process:
+
 QT5
  Enable/disable Qt5 support (default: OFF)
 QTERM_ENABLE_SSH
